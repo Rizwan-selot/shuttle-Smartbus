@@ -1,0 +1,83 @@
+@font-face {
+	font-family: 'iconbus';
+	src: url('iconbus.eot?561k5');
+	src: url('iconbus.eot?561k5#iefix') format('embedded-opentype'),
+		url('iconbus.ttf?561k5') format('truetype'), url('iconbus.woff?561k5')
+		format('woff'), url('iconbus.svg?561k5#icomoon') format('svg');
+}
+
+[class^="iconbus-"]:before, [class*=" iconbus-"]:before, .ol-checkbox.checked
+	{
+	font-family: 'iconbus' !important;
+	font-size: 13px;
+	font-style: normal;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.iconbus {
+	color: gray;
+	font-size: 13px;
+}
+
+.iconbus-job_missed .path1:before {
+	content: "\e900";
+	position: absolute;
+	top: -2px;
+}
+
+.iconbus-job_missed .path2:before {
+	content: "\e901";
+	margin-left: -1em;
+	position: absolute;
+	top: -2px;
+}
+
+.iconbus-job_upcoming .path1:before {
+	content: "\e902";
+	position: relative;
+	top: -5px;
+}
+
+.iconbus-job_upcoming .path2:before {
+	content: "\e903";
+	margin-left: -1em;
+	position: relative;
+	top: -5px;
+}
+
+.iconbus-job_visited:before {
+	content: "\e904";
+	position: relative;
+	top: -5px;
+}
+
+.iconbus-smartbus_off_trip:before {
+	content: "\e905";
+	position: relative;
+	top: -5px;
+}
+
+.iconbus-smartbus_on_trip:before {
+	content: "\e906";
+	position: relative;
+	top: -5px;
+}
+
+.iconbus-smartbus_total_trip:before {
+	content: "\e907";
+	position: relative;
+	top: -5px;
+}
+
+.iconbus-student_white:before {
+	content: "\e908";
+	position: relative;
+    top: -6px;
+}
+
+.iconbus-Union:before {
+	content: "\e909";
+	position: relative;
+	top: -5px;
+}

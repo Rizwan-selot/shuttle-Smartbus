@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generator: Gravit.io -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   style="isolation:isolate"
+   viewBox="0 0 28 28"
+   width="28"
+   height="28"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="filter.svg">
+  <metadata
+     id="metadata23">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1032"
+     id="namedview21"
+     showgrid="false"
+     inkscape:zoom="4.72"
+     inkscape:cx="-5.720339"
+     inkscape:cy="25"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g9" />
+  <defs
+     id="defs4">
+    <clipPath
+       id="_clipPath_bqlPzQZE9kxkfX1RzqmczFz34casll6h">
+      <rect
+         width="50"
+         height="50"
+         id="rect7"
+         x="0"
+         y="0" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#_clipPath_bqlPzQZE9kxkfX1RzqmczFz34casll6h)"
+     id="g9"
+     transform="translate(0,-22)">
+    <clipPath
+       id="_clipPath_lYJRBodrA7zWwgzkB5AurYVRXfeGuNtg">
+      <rect
+         x="0"
+         y="0"
+         width="50"
+         height="50"
+         id="rect12"
+         style="fill:#ffffff" />
+    </clipPath>
+    <g
+       clip-path="url(#_clipPath_lYJRBodrA7zWwgzkB5AurYVRXfeGuNtg)"
+       id="g14"
+       style="fill:#191919;fill-opacity:1"
+       transform="matrix(0.50079304,0,0,0.50079304,1.4633553,23.383946)">
+      <g
+         id="Group"
+         style="fill:#191919;fill-opacity:1">
+        <g
+           id="g17"
+           style="fill:#191919;fill-opacity:1">
+          <path
+             d="M 47.904,0 2.095,0 C 1.409,0 0.972,0.749 1.409,1.373 l 16.789,23.529 c 0.749,0.998 1.186,2.309 1.186,3.619 l 0,20.533 c 0.063,0.688 0.624,1.124 1.186,0.875 l 9.549,-3.621 c 0.313,-0.063 0.5,-0.437 0.5,-0.748 l 0,-17.039 c 0,-1.311 0.437,-2.559 1.186,-3.619 L 48.592,1.373 C 49.028,0.749 48.592,0 47.904,0 Z"
+             id="path19"
+             inkscape:connector-curvature="0"
+             style="fill:#191919;fill-opacity:1" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+﻿/* SmartBus v04.213.32 Bundled Local Fonts & Icon Fonts */
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/sb-assets/fonts/OpenSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'tree';
+  src: url('/sb-assets/fonts/tree.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'iconbus';
+  src: url('/sb-assets/fonts/iconbus.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'bt';
+  src: url('/sb-assets/fonts/bt.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'icon';
+  src: url('/sb-assets/fonts/icon.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'title-icon';
+  src: url('/sb-assets/fonts/title-icon.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'tti_tooltip';
+  src: url('/sb-assets/fonts/tti_tooltip.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}

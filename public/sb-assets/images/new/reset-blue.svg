@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:version="1.0 (6e3e5246a0, 2020-05-07)"
+   sodipodi:docname="reset.svg"
+   xml:space="preserve"
+   enable-background="new 0 0 512 512"
+   viewBox="0 0 512 512"
+   height="512px"
+   width="512px"
+   y="0px"
+   x="0px"
+   id="Layer_1"
+   version="1.1"><metadata
+   id="metadata9"><rdf:RDF><cc:Work
+       rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+         rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><defs
+   id="defs7" /><sodipodi:namedview
+   inkscape:current-layer="Layer_1"
+   inkscape:window-maximized="1"
+   inkscape:window-y="0"
+   inkscape:window-x="0"
+   inkscape:cy="256"
+   inkscape:cx="222.74905"
+   inkscape:zoom="1.5488281"
+   showguides="false"
+   showgrid="false"
+   id="namedview5"
+   inkscape:window-height="1026"
+   inkscape:window-width="1920"
+   inkscape:pageshadow="2"
+   inkscape:pageopacity="0"
+   guidetolerance="10"
+   gridtolerance="10"
+   objecttolerance="10"
+   borderopacity="1"
+   bordercolor="#666666"
+   pagecolor="#ffffff" />
+<path
+   style="fill:#234292;fill-opacity:1"
+   id="path2"
+   d="m 380.177,394.666 c -18.614,15.993 -39.758,27.887 -62.838,35.36 -18.021,5.81 -36.75,8.771 -55.547,8.771 -4.58,-0.045 -9.09,-0.182 -13.442,-0.522 -23.764,-1.755 -46.411,-7.951 -67.372,-18.296 -21.713,-10.708 -40.874,-25.607 -56.96,-44.27 -16.039,-18.546 -27.909,-39.689 -35.405,-62.77 -5.74,-17.885 -8.681,-36.637 -8.681,-55.66 0,-4.511 0.183,-9.011 0.523,-13.682 1.73,-23.467 7.904,-45.989 18.295,-66.985 10.755,-21.792 25.656,-40.943 44.179,-56.948 18.569,-16.028 39.711,-27.921 62.791,-35.394 21.691,-6.95 45.112,-9.513 69.491,-8.214 23.035,1.708 46.138,8.031 66.849,18.295 16.221,8.008 32.398,20.061 45.431,32.433 l -0.296,0.183 -70.206,62.359 192.436,21.935 -0.318,-190.077 -66.661,58.701 -0.32,0.216 C 422.077,59.641 398.701,41.79 373.114,29.191 343.655,14.564 312.008,5.928 278.811,3.48 246.642,1.589 213.4,4.995 182.324,15.054 149.81,25.523 120.145,42.19 94.22,64.609 68.176,87.005 47.353,113.856 32.247,144.398 17.756,173.914 9.143,205.55 6.705,238.518 6.251,244.795 6,251.015 6,257.281 c 0,26.52 4.146,52.767 12.234,77.966 10.436,32.467 27.091,62.041 49.485,88.015 22.375,25.974 49.283,46.774 79.835,61.926 29.527,14.582 61.196,23.218 94.074,25.632 5.923,0.457 11.893,0.708 17.817,0.708 h 1.207 c 26.498,0 52.654,-4.148 77.693,-12.26 32.421,-10.41 62.041,-27.065 88.105,-49.485 25.996,-22.441 46.821,-49.259 61.881,-79.834 l -63.977,-32.218 c -10.798,21.734 -25.608,40.873 -44.177,56.935"
+   fill="#656666" />
+</svg>
