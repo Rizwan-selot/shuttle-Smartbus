@@ -1913,10 +1913,12 @@ function LiveTrackingPage() {
                     <span>Shuttle</span>
                   </button>
                   <span
-                    className={`trk-cp-sheet-status-slant is-${cycleStatusSlug}`}
+                    className="trk-cp-sheet-status-slant"
                     title={`Cycle ${shuttleCpCycle} Status: ${cpData.cycleStatusLabel}`}
                   >
-                    {cpData.cycleStatusLabel}
+                    <span className={`trk-cp-sheet-status-pill is-${cycleStatusSlug}`}>
+                      {cpData.cycleStatusLabel}
+                    </span>
                   </span>
                 </div>
 
