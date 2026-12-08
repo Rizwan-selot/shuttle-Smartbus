@@ -41,6 +41,7 @@ import { Button } from "@/components/ui/button";
 import { SharedSidebar } from "@/components/routes-master/shared-sidebar";
 import { buildShuttleCpSummary } from "@/components/tracking/shuttle-cp-helpers";
 import { ShuttleAlertCard, type ShuttleAlertEntry } from "@/components/tracking/shuttle-alert-card";
+import { ShuttleStatusIcon, type ShuttleKpiIconKind } from "@/components/tracking/shuttle-status-icons";
 import {
   ACTUAL_PATH_COORDS,
   DEFINED_PATH_COORDS,
@@ -1279,22 +1280,27 @@ function LiveTrackingPage() {
               /* DEDICATED SHUTTLE TAB (FRS-SB-10350-1) */
               <>
                 <div className="trk-kpi-strip is-v2-six">
-                  {[
-                    { key: "ongoing", count: shuttleKpiCounts.ongoing, label: "Ongoing", cls: "kpi-running" },
-                    { key: "completed", count: shuttleKpiCounts.completed, label: "Completed", cls: "kpi-completed" },
-                    { key: "scheduled", count: shuttleKpiCounts.scheduled, label: "Scheduled", cls: "kpi-upcoming" },
-                    { key: "delayed", count: shuttleKpiCounts.delayed, label: "Delayed", cls: "kpi-fail" },
-                    { key: "not_started", count: shuttleKpiCounts.notStarted, label: "Not Started", cls: "kpi-notstarted" },
-                    { key: "all", count: shuttleKpiCounts.total, label: "Total", cls: "kpi-total" },
-                  ].map((k) => (
+                  {(
+                    [
+                      { key: "ongoing", icon: "ongoing", count: shuttleKpiCounts.ongoing, label: "Ongoing", cls: "kpi-running" },
+                      { key: "completed", icon: "completed", count: shuttleKpiCounts.completed, label: "Completed", cls: "kpi-completed" },
+                      { key: "scheduled", icon: "scheduled", count: shuttleKpiCounts.scheduled, label: "Scheduled", cls: "kpi-upcoming" },
+                      { key: "delayed", icon: "delayed", count: shuttleKpiCounts.delayed, label: "Delayed", cls: "kpi-fail" },
+                      { key: "not_started", icon: "not_started", count: shuttleKpiCounts.notStarted, label: "Not Started", cls: "kpi-notstarted" },
+                      { key: "all", icon: "total", count: shuttleKpiCounts.total, label: "Total", cls: "kpi-total" },
+                    ] as const
+                  ).map((k) => (
                     <button
                       key={k.key}
                       type="button"
                       onClick={() => setShuttleKpiFilter(k.key)}
                       className={`trk-kpi-box ${k.cls}${shuttleKpiFilter === k.key ? " is-active" : ""}`}
                     >
-                      <span className="trk-kpi-count">{k.count}</span>
-                      <span className="trk-kpi-label">{k.label}</span>
+                      <ShuttleStatusIcon kind={k.icon} size={22} />
+                      <div className="trk-kpi-meta">
+                        <span className="trk-kpi-count">{k.count}</span>
+                        <span className="trk-kpi-label">{k.label}</span>
+                      </div>
                     </button>
                   ))}
                 </div>
@@ -1464,11 +1470,7 @@ function LiveTrackingPage() {
                                   onClick={(e) => e.stopPropagation()}
                                   className="trk-tree-checkbox"
                                 />
-                                <img
-                                  src={getTripStatusIconUrl(aggStatus)}
-                                  alt={aggStatus}
-                                  className="w-3.5 h-3.5 object-contain shrink-0"
-                                />
+                                <ShuttleStatusIcon kind={aggStatus as ShuttleKpiIconKind} size={15} />
                               </div>
                               <div className="min-w-0 flex-1">
                                 <div className="flex items-center gap-1.5 min-w-0">
@@ -1540,12 +1542,6 @@ function LiveTrackingPage() {
                                       <div className="min-w-0 flex-1">
                                         <div className="flex items-center gap-1.5 flex-wrap">
                                           <span className="trk-child-reg">{vr.regNo}</span>
-                                          {vr.status === "delayed" && (
-                                            <span className="trk-tag-red">Delayed</span>
-                                          )}
-                                          {vr.status === "not_started" && (
-                                            <span className="trk-v2-notstarted-pill">Not Started</span>
-                                          )}
                                         </div>
                                         <div className="trk-child-meta">
                                           <span>{vr.lastUpdate}</span>
@@ -1554,6 +1550,19 @@ function LiveTrackingPage() {
                                     </div>
                                     {(() => {
                                       const cyc = getShuttleCycleCols(vr.currentCycleLabel);
+                                      const statusText =
+                                        vr.status === "delayed"
+                                          ? "Delayed"
+                                          : vr.status === "not_started"
+                                          ? "Not Started"
+                                          : vr.status === "scheduled"
+                                          ? "Scheduled"
+                                          : vr.status === "completed"
+                                          ? "Completed"
+                                          : vr.status === "cancelled"
+                                          ? "Cancelled"
+                                          : "Ongoing";
+                                      const cycleHoverText = `Cycle ${cyc.count} · ${statusText}`;
                                       return (
                                         <>
                                           <div
@@ -1564,13 +1573,19 @@ function LiveTrackingPage() {
                                           >
                                             {cyc.dir}
                                           </div>
-                                          <div
-                                            className={`trk-cell-stat text-center ${
-                                              cyc.count === "0" ? "is-zero" : "text-[#1542b7]"
-                                            }`}
-                                            title={cyc.countTip}
-                                          >
-                                            {cyc.count}
+                                          <div className="trk-cell-stat text-center">
+                                            <span
+                                              className={`trk-bus-tip-wrap justify-center ${
+                                                vr.status === "delayed"
+                                                  ? "text-[#b91c1c]"
+                                                  : cyc.count === "0"
+                                                  ? "is-zero"
+                                                  : "text-[#1542b7]"
+                                              }`}
+                                            >
+                                              <span>{cyc.count}</span>
+                                              <span className="trk-bus-tip is-center">{cycleHoverText}</span>
+                                            </span>
                                           </div>
                                         </>
                                       );
