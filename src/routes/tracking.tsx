@@ -1477,11 +1477,6 @@ function LiveTrackingPage() {
                                   <span className="trk-hier-trip-title truncate" title={trip.name}>
                                     {trip.name}
                                   </span>
-                                  {ongoingCount > 0 ? (
-                                    <span className="trk-tag-green shrink-0">Ongoing</span>
-                                  ) : delayedCount > 0 ? (
-                                    <span className="trk-tag-red shrink-0">Delayed</span>
-                                  ) : null}
                                 </div>
                                 <div className="trk-hier-trip-sub">
                                   <span>{trip.sub}</span>
